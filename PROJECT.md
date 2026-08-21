@@ -43,7 +43,7 @@ claude-git-mcp-tutorial/
 - [x] Write src files (types, data, controllers, routes, index)
 - [x] `npm install`
 - [x] Manual verification of all 5 endpoints (GET all, GET :id, POST, PUT, DELETE, 404 cases)
-- [ ] `git init` + initial commit
+- [x] `git init` + initial commit
 
 ## Notes / Decisions
 - No repository pattern by explicit request — direct array mutation in the controller.
